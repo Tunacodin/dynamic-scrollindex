@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "DynamicScrollToIndex",
+    "slug": "dynamic-scrolltoindex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tuna.dynamicscrolltoindex"
+    },
+    "android": {
+      "package": "com.tuna.dynamicscrolltoindex"
+    },
+    "web": {}
+  }
+}
