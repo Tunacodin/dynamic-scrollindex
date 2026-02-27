@@ -6,7 +6,9 @@
 
 ## 📹 Demo
 
-https://github.com/user-attachments/assets/demo.mov
+https://github.com/user-attachments/assets/b5d14676-425e-4766-9800-36caf2263ebe
+
+
 
 *İzlediğiniz videoda: LEFT/CENTER/RIGHT butonlarıyla viewPosition değiştirme, tab bar ile content senkronizasyonu, ve smooth scroll animasyonları.*
 
